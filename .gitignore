@@ -9,3 +9,4 @@ __pycache__/
 job_tracker.log
 runtime_state.json
 donotsave/
+test_script.py
