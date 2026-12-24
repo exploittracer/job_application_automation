@@ -1,0 +1,10 @@
+credentials.json
+service_account.json
+token.json
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+job_tracker.log
+runtime_state.json
