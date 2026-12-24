@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 job_tracker.log
 runtime_state.json
+donotsave/
